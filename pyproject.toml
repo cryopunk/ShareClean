@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shareclean"
+version = "0.1.0"
+description = "Local metadata-only cleaning of file copies with redacted reports"
+requires-python = ">=3.11"
+dependencies = [
+    "Pillow>=11.3,<14",
+    "pypdf>=6.0,<7",
+]
+
+[project.scripts]
+shareclean = "shareclean.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
